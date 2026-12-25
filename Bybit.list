@@ -1,0 +1,54 @@
+# NAME: Bybit
+# AUTHOR: Nice930214
+# REPO: https://github.com/Nice930214/loon-rules
+# UPDATED: 2026-12-25 22:12:22
+# SOURCE: Bybit 官方 API 文档 + v2fly/domain-list-community + Loon 真机抓包验证
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 41
+# PROCESS-NAME: 2
+# TOTAL: 44
+
+DOMAIN,bybit.ada.support
+DOMAIN-SUFFIX,api-testnet.manepa.jp
+DOMAIN-SUFFIX,api-testnet.spark-fintech.com
+DOMAIN-SUFFIX,api.bybit.ae
+DOMAIN-SUFFIX,api.bybit.id
+DOMAIN-SUFFIX,api.bybit.nl
+DOMAIN-SUFFIX,api.bybit.tr
+DOMAIN-SUFFIX,api.bybitgeorgia.ge
+DOMAIN-SUFFIX,api.manepa.jp
+DOMAIN-SUFFIX,api.spark-fintech.com
+DOMAIN-SUFFIX,byabcde.com
+DOMAIN-SUFFIX,byapis.com
+DOMAIN-SUFFIX,byapps.net
+DOMAIN-SUFFIX,bybdc6.com
+DOMAIN-SUFFIX,bybit-global.com
+DOMAIN-SUFFIX,bybit.biz
+DOMAIN-SUFFIX,bybit.cloud
+DOMAIN-SUFFIX,bybit.com
+DOMAIN-SUFFIX,bybit.eu
+DOMAIN-SUFFIX,bybit.kz
+DOMAIN-SUFFIX,bybit.org
+DOMAIN-SUFFIX,bybitglobal.com
+DOMAIN-SUFFIX,bybitx.global
+DOMAIN-SUFFIX,bycbe.com
+DOMAIN-SUFFIX,bycsi.com
+DOMAIN-SUFFIX,byd3c3.com
+DOMAIN-SUFFIX,bymj.io
+DOMAIN-SUFFIX,bytick.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,ng-dex.com
+DOMAIN-SUFFIX,stream.bybit.id
+DOMAIN-SUFFIX,stream.bybit.tr
+DOMAIN-SUFFIX,stream.bybitgeorgia.ge
+DOMAIN-SUFFIX,stream.manepa.jp
+DOMAIN-SUFFIX,stream.spark-fintech.com
+DOMAIN-SUFFIX,wsot2022.com
+DOMAIN-SUFFIX,www.bybit.id
+DOMAIN-SUFFIX,www.bybit.tr
+DOMAIN-SUFFIX,www.bybitgeorgia.ge
+DOMAIN-SUFFIX,www.manepa.jp
+DOMAIN-SUFFIX,www.spark-fintech.com
+PROCESS-NAME,Bybit
+PROCESS-NAME,Bybit.exe
